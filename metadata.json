@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Simple Analytics Platform",
+  "description": "A lightweight analytics dashboard to track app events by day, featuring event logging, visualization, and management.",
+  "requestFramePermissions": []
+}
